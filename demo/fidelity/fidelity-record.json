@@ -1,0 +1,146 @@
+{
+  "fonts": {
+    "status": "approximate",
+    "selected": "Arial Bold, Windows arialbd.ttf",
+    "render_size": "18.4 design pixels for headings/navigation; row labels use measured component sizes",
+    "rasterization": "Dear ImGui stb_truetype, oversample 3 horizontal / 2 vertical",
+    "candidates_compared": [
+      "Segoe UI Semibold",
+      "Arial Bold",
+      "Roboto Medium"
+    ],
+    "evidence": "demo/fidelity/font-candidates.png and final-comparison/details/heading/reference-before-final.png",
+    "uncertainty": "Original font files were not supplied; Arial Bold is selected from visual glyph, width and weight evidence, not proven original identity."
+  },
+  "icons": {
+    "status": "approximate",
+    "source": "Font Awesome Free 5.15.4 solid, embedded in icons_data.h",
+    "official_source": "https://github.com/FortAwesome/Font-Awesome/tree/5.15.4",
+    "license": "SIL OFL 1.1; see demo/assets/Font-Awesome-LICENSE.txt",
+    "glyphs": {
+      "user": "f007",
+      "skull": "f54c",
+      "wrench": "f0ad",
+      "crown": "f521",
+      "gear": "f013",
+      "archive": "f187",
+      "server": "f233",
+      "calendar": "f073",
+      "double-chevron": "f101",
+      "event-logger": "f126",
+      "event-blocker": "f0e3"
+    },
+    "custom_reconstructions": [
+      "Terminal badge",
+      "Triangular brand mark",
+      "R logo and red facets"
+    ],
+    "uncertainty": "Icon family/variant is inferred from screenshots; some silhouettes remain approximate."
+  },
+  "layout": {
+    "status": "approximate",
+    "normal_capture": [
+      1136,
+      740
+    ],
+    "wide_visuals_capture": [
+      1600,
+      740
+    ],
+    "corrections": [
+      "Heading/row sizes and weights",
+      "Help marker metrics and baselines",
+      "Reference icons, tab icons, calendars and button details",
+      "Key badge bounds, placement and integer DPI text",
+      "Player button/row spacing",
+      "Aimbot row, graph and trigger-panel positions",
+      "Visuals wide columns, preview geometry and subdued toggle states",
+      "Surface colors, gradients, rounded corners and small color-swatch glows",
+      "Root scroll suppression to prevent missing icons between page captures"
+    ],
+    "uncertainty": "Application crops manually estimated. Early references are compressed video frames with differing proportions; backdrops and original assets unavailable."
+  },
+  "acceptance": {
+    "status": "partial_fidelity",
+    "target_achieved": false,
+    "measured_target": 0.98,
+    "critical_detail_regions": [
+      {
+        "region": "heading",
+        "bounds_ltrb": [
+          298,
+          99,
+          510,
+          141
+        ],
+        "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+        "before_ssim": 0.6716435646202081,
+        "final_ssim": 0.8096806771902652,
+        "before_rgb_mae": 0.07238327196706773,
+        "final_rgb_mae": 0.04749132357345454
+      },
+      {
+        "region": "navigation",
+        "bounds_ltrb": [
+          30,
+          126,
+          248,
+          334
+        ],
+        "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+        "before_ssim": 0.8194222854616883,
+        "final_ssim": 0.8827386978971374,
+        "before_rgb_mae": 0.049013986328476346,
+        "final_rgb_mae": 0.029380572506584376
+      },
+      {
+        "region": "logo",
+        "bounds_ltrb": [
+          107,
+          35,
+          160,
+          87
+        ],
+        "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+        "before_ssim": 0.39006911507944503,
+        "final_ssim": 0.8151438709987517,
+        "before_rgb_mae": 0.1688551182446854,
+        "final_rgb_mae": 0.05926226320232979
+      },
+      {
+        "region": "toggle-and-label",
+        "bounds_ltrb": [
+          299,
+          150,
+          668,
+          185
+        ],
+        "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+        "before_ssim": 0.8966048412994104,
+        "final_ssim": 0.8944559084852196,
+        "before_rgb_mae": 0.034337030205035944,
+        "final_rgb_mae": 0.034776302571615826
+      },
+      {
+        "region": "key-badge",
+        "bounds_ltrb": [
+          575,
+          270,
+          667,
+          301
+        ],
+        "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+        "before_ssim": 0.5681930188411131,
+        "final_ssim": 0.7406235673930732,
+        "before_rgb_mae": 0.05404577913446819,
+        "final_rgb_mae": 0.03732731989476482
+      }
+    ],
+    "remaining": [
+      "Exact original font and icon identity not established",
+      "Compression/antialiasing, opacity and backdrop differences remain",
+      "Some component geometry differs by more than one reference pixel",
+      "MH Settings, Premium Menus and unshown subpages remain inferred from the available references"
+    ]
+  }
+}
